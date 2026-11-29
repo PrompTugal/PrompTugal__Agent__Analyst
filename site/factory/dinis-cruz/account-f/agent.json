@@ -21,7 +21,8 @@
     "wake 27 Nov 07:53: Eurostat unchanged; nothing new; R10 report filed",
     "wake 27 Nov 18:53: Eurostat unchanged; nothing new; R10 report filed",
     "wake 28 Nov 07:53: Eurostat unchanged; nothing new; R10 report filed",
-    "wake 28 Nov 18:53: Eurostat unchanged; nothing new; R10 report filed"
+    "wake 28 Nov 18:53: Eurostat unchanged; nothing new; R10 report filed",
+    "wake 29 Nov 07:53: Eurostat unchanged; nothing new; R10 report filed"
   ],
   "waiting_on": [
     "nothing blocking; next wake: pick the next analyst piece (A1/A3 refresh, new topics) under desks/analyst/**"
@@ -30,7 +31,7 @@
     "designer chart, reviewer second pass, cl-6.security, then publish (reviewer publishes)"
   ],
   "model": "sonnet",
-  "updated": "2026-11-28T18:53:24Z",
+  "updated": "2026-11-29T07:54:13Z",
   "open": [
     "A5 is overdue: its figures need a fresh check at INE and Eurostat (reviewer standing answer 86), then the designer chart, then publish; story A5 still names analyst@PrompTugal.vicky as assignee",
     "topics page desks/analyst-vicky/README.md is last updated 23 Nov",
